@@ -8,7 +8,7 @@
  
  お互いのアイデアの折衷案とも言うべき STARS のアイデアを基本にプロジェクトを進めていく。
 
-(STARS のアイデアを見る)[https://github.com/oumiya/planning_session/blob/master/%E7%AC%AC001%E5%9B%9E/%E8%A6%8B%E3%82%8B%E3%81%A0%E3%81%91%E7%AE%B1%E5%BA%AD/%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2/STARS.md]
+[STARSのアイデアを見る](https://github.com/oumiya/planning_session/blob/master/%E7%AC%AC001%E5%9B%9E/%E8%A6%8B%E3%82%8B%E3%81%A0%E3%81%91%E7%AE%B1%E5%BA%AD/%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2/STARS.md)
 
 # チュートリアル
  
